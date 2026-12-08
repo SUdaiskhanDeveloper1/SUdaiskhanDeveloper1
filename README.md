@@ -130,17 +130,57 @@ const sudais = {
 
 ---
 
-## 📫 Let’s Connect
 
-I’m open to **Frontend Developer, Full-Stack Developer, and Software Engineer** roles, including remote opportunities.
 
-📧 [Sudais8075@gmail.com](mailto:Sudais8075@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/sudaiskhan733)
+
+<!-- CONTACT SECTION -->
+
+<h2 align="center">📫 Let's Connect</h2>
+
+<p align="center">
+  I'm open to <b>Frontend Developer, Full-Stack Developer,
+  and Software Engineer</b> roles, including remote opportunities.
+</p>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333ea,100:4f46e5&height=100&section=footer" width="100%" alt="" />
+  <a href="mailto:Sudais8075@gmail.com">
+    <img
+      src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+      alt="Email"
+    />
+  </a>
+
+  &nbsp;
+
+  <a href="https://www.linkedin.com/in/sudaiskhan733">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="LinkedIn"
+    />
+  </a>
+
+  <br/><br/>
+
+  <b>📍 Islamabad, Pakistan · Open to Remote Opportunities</b>
 
 </div>
+
+<br/>
+
+<!-- FOOTER IMAGE -->
+
+<div align="center">
+
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:9333ea,100:4f46e5&height=120&section=footer"
+    width="100%"
+    alt="Purple and Indigo Gradient Footer"
+  />
+
+</div>
+
+
 
 <!--
 Keywords: Full-Stack Developer, Frontend Developer, Software Engineer, React Developer, Next.js Developer,
